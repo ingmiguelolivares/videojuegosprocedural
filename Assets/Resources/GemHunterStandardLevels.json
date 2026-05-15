@@ -1,0 +1,130 @@
+{
+  "levels": [
+    {
+      "id": "jardin_controlado",
+      "displayName": "Jardin controlado",
+      "width": 8,
+      "height": 8,
+      "maxMove": 22,
+      "lowMoveTrigger": 5,
+      "boardRows": [
+        "########",
+        "########",
+        "##....##",
+        "########",
+        "########",
+        "##....##",
+        "########",
+        "########"
+      ],
+      "logicRows": [
+        "GGGGGGGG",
+        "GGCGGCGG",
+        "GG....GG",
+        "GGGGGGGG",
+        "GGGGGGGG",
+        "GG....GG",
+        "GGCGGCGG",
+        "GGGGGGGG"
+      ],
+      "goalGemIndices": [0, 2, 4],
+      "goalCounts": [8, 8, 8]
+    },
+    {
+      "id": "puente_central",
+      "displayName": "Puente central",
+      "width": 9,
+      "height": 9,
+      "maxMove": 25,
+      "lowMoveTrigger": 6,
+      "boardRows": [
+        "####.####",
+        "####.####",
+        "####.####",
+        "..#####..",
+        "#########",
+        "..#####..",
+        "####.####",
+        "####.####",
+        "####.####"
+      ],
+      "logicRows": [
+        "GGGG.GGGG",
+        "GCGG.GGCG",
+        "GGGG.GGGG",
+        "..GGGGG..",
+        "GGGBBBGGG",
+        "..GGGGG..",
+        "GGGG.GGGG",
+        "GCGG.GGCG",
+        "GGGG.GGGG"
+      ],
+      "goalGemIndices": [1, 3, 5],
+      "goalCounts": [9, 8, 8]
+    },
+    {
+      "id": "camara_rocas",
+      "displayName": "Camara rocas",
+      "width": 10,
+      "height": 8,
+      "maxMove": 28,
+      "lowMoveTrigger": 7,
+      "boardRows": [
+        "..######..",
+        ".########.",
+        "##########",
+        "####..####",
+        "####..####",
+        "##########",
+        ".########.",
+        "..######.."
+      ],
+      "logicRows": [
+        "..GGGGGG..",
+        ".GCGGGGCG.",
+        "GGGGBBGGGG",
+        "GGGG..GGGG",
+        "GGGG..GGGG",
+        "GGGGBBGGGG",
+        ".GCGGGGCG.",
+        "..GGGGGG.."
+      ],
+      "goalGemIndices": [0, 1, 4],
+      "goalCounts": [10, 8, 8]
+    },
+    {
+      "id": "fortaleza_simetrica",
+      "displayName": "Fortaleza simetrica",
+      "width": 10,
+      "height": 10,
+      "maxMove": 30,
+      "lowMoveTrigger": 8,
+      "boardRows": [
+        "##########",
+        "##..##..##",
+        "##########",
+        "##########",
+        "####..####",
+        "####..####",
+        "##########",
+        "##########",
+        "##..##..##",
+        "##########"
+      ],
+      "logicRows": [
+        "GGGGGGGGGG",
+        "GG..GG..GG",
+        "GCGGBBGGCG",
+        "GGGGGGGGGG",
+        "GGBB..BBGG",
+        "GGBB..BBGG",
+        "GGGGGGGGGG",
+        "GCGGBBGGCG",
+        "GG..GG..GG",
+        "GGGGGGGGGG"
+      ],
+      "goalGemIndices": [2, 3, 5],
+      "goalCounts": [10, 10, 9]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "levels": [
+    {
+      "id": "arrecife_basico",
+      "displayName": "Arrecife basico",
+      "shape": "rectangle",
+      "seed": 4201,
+      "width": 8,
+      "height": 8,
+      "maxMove": 22,
+      "lowMoveTrigger": 5,
+      "holeChance": 0.02,
+      "crateChance": 0.05,
+      "blockerChance": 0.0,
+      "goalGemIndices": [0, 2, 4],
+      "goalCounts": [8, 8, 8]
+    },
+    {
+      "id": "cueva_rocas",
+      "displayName": "Cueva rocas",
+      "shape": "cavern",
+      "seed": 7317,
+      "width": 9,
+      "height": 9,
+      "maxMove": 26,
+      "lowMoveTrigger": 6,
+      "holeChance": 0.08,
+      "crateChance": 0.1,
+      "blockerChance": 0.03,
+      "goalGemIndices": [1, 3, 5],
+      "goalCounts": [9, 9, 7]
+    },
+    {
+      "id": "islas_gemas",
+      "displayName": "Islas gemas",
+      "shape": "islands",
+      "seed": 5189,
+      "width": 10,
+      "height": 8,
+      "maxMove": 28,
+      "lowMoveTrigger": 7,
+      "holeChance": 0.05,
+      "crateChance": 0.08,
+      "blockerChance": 0.04,
+      "goalGemIndices": [0, 1, 4],
+      "goalCounts": [10, 8, 8]
+    },
+    {
+      "id": "reloj_de_arena",
+      "displayName": "Reloj de arena",
+      "shape": "hourglass",
+      "seed": 9094,
+      "width": 10,
+      "height": 10,
+      "maxMove": 30,
+      "lowMoveTrigger": 8,
+      "holeChance": 0.04,
+      "crateChance": 0.12,
+      "blockerChance": 0.05,
+      "goalGemIndices": [2, 3, 5],
+      "goalCounts": [10, 10, 9]
+    }
+  ]
+}

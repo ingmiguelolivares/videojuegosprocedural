@@ -1,0 +1,68 @@
+{
+  "scenarios": [
+    {
+      "id": "green_fields",
+      "displayName": "Pradera",
+      "theme": "grassland",
+      "seed": 421,
+      "mapWidth": 24,
+      "mapDepth": 24,
+      "maxHeight": 3,
+      "terrainScale": 8.5,
+      "sandLevel": 0.18,
+      "grassLevel": 0.78,
+      "objectChance": 0.08,
+      "treeChance": 0.64,
+      "rockChance": 0.22,
+      "houseCount": 1
+    },
+    {
+      "id": "dune_outpost",
+      "displayName": "Desierto",
+      "theme": "desert",
+      "seed": 1387,
+      "mapWidth": 26,
+      "mapDepth": 24,
+      "maxHeight": 2,
+      "terrainScale": 10.5,
+      "sandLevel": 0.95,
+      "grassLevel": 0.98,
+      "objectChance": 0.05,
+      "treeChance": 0.08,
+      "rockChance": 0.72,
+      "houseCount": 1
+    },
+    {
+      "id": "village_blocks",
+      "displayName": "Aldea",
+      "theme": "village",
+      "seed": 905,
+      "mapWidth": 28,
+      "mapDepth": 28,
+      "maxHeight": 3,
+      "terrainScale": 9.0,
+      "sandLevel": 0.12,
+      "grassLevel": 0.72,
+      "objectChance": 0.07,
+      "treeChance": 0.38,
+      "rockChance": 0.18,
+      "houseCount": 4
+    },
+    {
+      "id": "stone_hills",
+      "displayName": "Colinas",
+      "theme": "hills",
+      "seed": 1748,
+      "mapWidth": 28,
+      "mapDepth": 26,
+      "maxHeight": 3,
+      "terrainScale": 12.0,
+      "sandLevel": 0.08,
+      "grassLevel": 0.7,
+      "objectChance": 0.045,
+      "treeChance": 0.5,
+      "rockChance": 0.32,
+      "houseCount": 1
+    }
+  ]
+}

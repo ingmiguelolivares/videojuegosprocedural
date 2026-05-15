@@ -1,0 +1,68 @@
+{
+  "scenarios": [
+    {
+      "id": "costa_arena",
+      "displayName": "Costa arena",
+      "seed": 2026,
+      "mapWidth": 48,
+      "mapHeight": 28,
+      "terrainScale": 0.07,
+      "waterLevel": 0.33,
+      "sandLevel": 0.52,
+      "forestChance": 0.1,
+      "rockChance": 0.04,
+      "flowerChance": 0.06,
+      "pathThickness": 2,
+      "tilePixelSize": 64,
+      "pixelsPerUnit": 64
+    },
+    {
+      "id": "bosque_flores",
+      "displayName": "Bosque flores",
+      "seed": 7311,
+      "mapWidth": 52,
+      "mapHeight": 30,
+      "terrainScale": 0.06,
+      "waterLevel": 0.18,
+      "sandLevel": 0.32,
+      "forestChance": 0.42,
+      "rockChance": 0.03,
+      "flowerChance": 0.18,
+      "pathThickness": 2,
+      "tilePixelSize": 64,
+      "pixelsPerUnit": 64
+    },
+    {
+      "id": "islas_rocosas",
+      "displayName": "Islas rocosas",
+      "seed": 4150,
+      "mapWidth": 46,
+      "mapHeight": 28,
+      "terrainScale": 0.1,
+      "waterLevel": 0.38,
+      "sandLevel": 0.48,
+      "forestChance": 0.16,
+      "rockChance": 0.16,
+      "flowerChance": 0.04,
+      "pathThickness": 1,
+      "tilePixelSize": 64,
+      "pixelsPerUnit": 64
+    },
+    {
+      "id": "llanura_camino",
+      "displayName": "Llanura camino",
+      "seed": 9804,
+      "mapWidth": 56,
+      "mapHeight": 32,
+      "terrainScale": 0.05,
+      "waterLevel": 0.16,
+      "sandLevel": 0.26,
+      "forestChance": 0.18,
+      "rockChance": 0.07,
+      "flowerChance": 0.12,
+      "pathThickness": 3,
+      "tilePixelSize": 64,
+      "pixelsPerUnit": 64
+    }
+  ]
+}

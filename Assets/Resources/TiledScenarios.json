@@ -1,0 +1,56 @@
+{
+  "scenarios": [
+    {
+      "id": "desierto_rocoso",
+      "displayName": "Desierto rocoso",
+      "seed": 42,
+      "mapWidth": 28,
+      "mapHeight": 16,
+      "houseChance": 0.06,
+      "useSandGround": true,
+      "sandRockChance": 0.38,
+      "brickWallChance": 0.04,
+      "maxBrickWallHeight": 2,
+      "minBrickWallSpacing": 8
+    },
+    {
+      "id": "ruinas_de_ladrillo",
+      "displayName": "Ruinas de ladrillo",
+      "seed": 128,
+      "mapWidth": 32,
+      "mapHeight": 16,
+      "houseChance": 0.04,
+      "useSandGround": true,
+      "sandRockChance": 0.18,
+      "brickWallChance": 0.34,
+      "maxBrickWallHeight": 4,
+      "minBrickWallSpacing": 4
+    },
+    {
+      "id": "aldea_en_arena",
+      "displayName": "Aldea en arena",
+      "seed": 321,
+      "mapWidth": 30,
+      "mapHeight": 16,
+      "houseChance": 0.24,
+      "useSandGround": true,
+      "sandRockChance": 0.14,
+      "brickWallChance": 0.08,
+      "maxBrickWallHeight": 2,
+      "minBrickWallSpacing": 7
+    },
+    {
+      "id": "campo_con_muros",
+      "displayName": "Campo con muros",
+      "seed": 777,
+      "mapWidth": 30,
+      "mapHeight": 16,
+      "houseChance": 0.16,
+      "useSandGround": false,
+      "sandRockChance": 0.0,
+      "brickWallChance": 0.2,
+      "maxBrickWallHeight": 3,
+      "minBrickWallSpacing": 5
+    }
+  ]
+}
