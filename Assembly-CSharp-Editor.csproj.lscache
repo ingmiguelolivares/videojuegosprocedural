@@ -21,7 +21,7 @@ ProjectAssetsFile=<PATH>Temp/obj/Assembly-CSharp-Editor/project.assets.json
 RootNamespace=
 RunAnalyzers=
 RunAnalyzersDuringLiveAnalysis=
-SolutionPath=<PATH>VideojuegosProcedural.sln
+SolutionPath=*Undefined*
 TargetFrameworkIdentifier=.NETStandard
 TargetPath=<PATH>Temp/bin/Debug/Assembly-CSharp-Editor.dll
 TargetRefPath=
@@ -60,19 +60,19 @@ Assets/
 Temp/obj/Assembly-CSharp-Editor/.NETStandard,Version=v2.1.AssemblyAttributes.cs
 
 [metadataReferences]
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/AndroidPlayer/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/AndroidPlayer/
  Unity.Android.Gradle.dll
  Unity.Android.Types.dll
  UnityEditor.Android.Extensions.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/iOSSupport/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/iOSSupport/
  UnityEditor.Apple.Extensions.Common.dll
  UnityEditor.iOS.Extensions.Common.dll
  UnityEditor.iOS.Extensions.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/
  LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
  WebGLSupport/UnityEditor.WebGL.Extensions.dll
  WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/Managed/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/Managed/
  UnityEditor.Graphs.dll
  UnityEngine/
   UnityEditor.AccessibilityModule.dll
@@ -193,10 +193,10 @@ Temp/obj/Assembly-CSharp-Editor/.NETStandard,Version=v2.1.AssemblyAttributes.cs
   UnityEngine.VRModule.dll
   UnityEngine.WindModule.dll
   UnityEngine.XRModule.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/
  UnityEditor.iOS.Extensions.Xcode.dll
  UnityEditor.OSXStandalone.Extensions.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/UnityReferenceAssemblies/unity-4.8-api/Facades/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/UnityReferenceAssemblies/unity-4.8-api/Facades/
  Microsoft.Win32.Primitives.dll
  netstandard.dll
  System.AppContext.dll
@@ -305,7 +305,7 @@ Temp/obj/Assembly-CSharp-Editor/.NETStandard,Version=v2.1.AssemblyAttributes.cs
  System.Xml.XmlSerializer.dll
  System.Xml.XPath.dll
  System.Xml.XPath.XDocument.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/UnityReferenceAssemblies/unity-4.8-api/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/UnityReferenceAssemblies/unity-4.8-api/
  Microsoft.CSharp.dll
  mscorlib.dll
  System.ComponentModel.Composition.dll
@@ -336,6 +336,7 @@ Library/PackageCache/
  com.unity.collections@56bff8827a7e/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.dll
  com.unity.ext.nunit@031a54704bff/net40/unity-custom/nunit.framework.dll
  com.unity.nuget.mono-cecil@d6f9955a5d5f/Mono.Cecil.dll
+ com.unity.testtools.codecoverage@e4e5058206c0/lib/ReportGenerator/ReportGeneratorMerged.dll
  com.unity.visualscripting@6279e2b7c485/Editor/VisualScripting.Core/Dependencies/
   DotNetZip/Unity.VisualScripting.IonicZip.dll
   YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
@@ -370,8 +371,11 @@ Library/ScriptAssemblies/
  Unity.Bindings.OpenImageIO.Editor.dll
  Unity.Burst.dll
  Unity.Burst.Editor.dll
+ Unity.Cinemachine.dll
+ Unity.Cinemachine.Editor.dll
  Unity.Collections.dll
  Unity.Collections.Editor.dll
+ Unity.EditorCoroutines.Editor.dll
  Unity.InputSystem.dll
  Unity.InputSystem.ForUI.dll
  Unity.InternalAPIEditorBridge.001.dll
@@ -380,6 +384,7 @@ Library/ScriptAssemblies/
  Unity.Mathematics.Editor.dll
  Unity.Multiplayer.Center.Common.dll
  Unity.Multiplayer.Center.Editor.dll
+ Unity.Performance.Profile-Analyzer.Editor.dll
  Unity.PlasticSCM.Editor.dll
  Unity.Recorder.Base.dll
  Unity.Recorder.dll
@@ -401,9 +406,15 @@ Library/ScriptAssemblies/
  Unity.RenderPipelines.Universal.Shaders.dll
  Unity.Rider.Editor.dll
  Unity.Searcher.Editor.dll
+ Unity.Settings.Editor.dll
  Unity.ShaderGraph.Editor.dll
+ Unity.Splines.dll
+ Unity.Splines.Editor.dll
  Unity.Sysroot.Linux_x86_64.dll
  Unity.SysrootPackage.Editor.dll
+ Unity.TestTools.CodeCoverage.Editor.dll
+ Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.dll
+ Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.dll
  Unity.TextMeshPro.dll
  Unity.TextMeshPro.Editor.dll
  Unity.Timeline.dll
@@ -427,7 +438,7 @@ Library/ScriptAssemblies/
 Temp/bin/Debug/Assembly-CSharp.dll
 
 [analyzerReferences]
-../../../
+../../../../
  ../../Users/miguelolivares/.vscode/extensions/visualstudiotoolsforunity.vstuc-1.2.2/Analyzers/Microsoft.Unity.Analyzers.dll
  applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/Tools/Unity.SourceGenerators/
   Unity.Properties.SourceGenerator.dll

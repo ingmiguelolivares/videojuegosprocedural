@@ -21,7 +21,7 @@ ProjectAssetsFile=<PATH>Temp/obj/Assembly-CSharp/project.assets.json
 RootNamespace=
 RunAnalyzers=
 RunAnalyzersDuringLiveAnalysis=
-SolutionPath=<PATH>VideojuegosProcedural.sln
+SolutionPath=*Undefined*
 TargetFrameworkIdentifier=.NETStandard
 TargetPath=<PATH>Temp/bin/Debug/Assembly-CSharp.dll
 TargetRefPath=
@@ -95,6 +95,10 @@ Assets/scripts/ICG/
  MainMenuController.cs
  MatrixSpriteFactory.cs
  movimiento personaje/movimiento.cs
+ Procedural3DFirstPersonController.cs
+ Procedural3DScenarioDefinition.cs
+ Procedural3DScenarioSelectorUI.cs
+ Procedural3DWorldGenerator.cs
  ProceduralTilemapGenerator.cs
  TiledMapSceneBootstrapper.cs
  TiledProceduralCharacterController2D.cs
@@ -110,17 +114,29 @@ Assets/scripts/ICG/
   cielo1.cs
   Piso.cs
   SpriteGridSpawner.cs
+Assets/StarterAssets/FirstPersonController/Scripts/
+ BasicRigidBodyPush.cs
+ FirstPersonController.cs
+Assets/StarterAssets/
+ InputSystem/StarterAssetsInputs.cs
+ Mobile/Scripts/
+  CanvasInputs/UICanvasControllerInput.cs
+  Utilities/MobileDisableAutoSwitchControls.cs
+  VirtualInputs/
+   UIVirtualButton.cs
+   UIVirtualJoystick.cs
+   UIVirtualTouchZone.cs
 Assets/TutorialInfo/Scripts/Readme.cs
 Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
 
 [metadataReferences]
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/AndroidPlayer/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/AndroidPlayer/
  Unity.Android.Gradle.dll
  Unity.Android.Types.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/iOSSupport/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/PlaybackEngines/iOSSupport/
  UnityEditor.Apple.Extensions.Common.dll
  UnityEditor.iOS.Extensions.Common.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/Managed/UnityEngine/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/Managed/UnityEngine/
  UnityEditor.AccessibilityModule.dll
  UnityEditor.AdaptivePerformanceModule.dll
  UnityEditor.BuildProfileModule.dll
@@ -237,7 +253,7 @@ Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
  UnityEngine.VRModule.dll
  UnityEngine.WindModule.dll
  UnityEngine.XRModule.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/NetStandard/compat/2.1.0/shims/netfx/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/NetStandard/compat/2.1.0/shims/netfx/
  mscorlib.dll
  System.ComponentModel.Composition.dll
  System.Core.dll
@@ -255,7 +271,7 @@ Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
  System.Xml.dll
  System.Xml.Linq.dll
  System.Xml.Serialization.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/
  Microsoft.Win32.Primitives.dll
  System.AppContext.dll
  System.Buffers.dll
@@ -359,14 +375,15 @@ Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
  System.Xml.XmlSerializer.dll
  System.Xml.XPath.dll
  System.Xml.XPath.XDocument.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/NetStandard/
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/NetStandard/
  Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll
  ref/2.1.0/netstandard.dll
-../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.iOS.Extensions.Xcode.dll
+../../../../applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.iOS.Extensions.Xcode.dll
 Library/PackageCache/
  com.unity.collections@56bff8827a7e/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.dll
  com.unity.ext.nunit@031a54704bff/net40/unity-custom/nunit.framework.dll
  com.unity.nuget.mono-cecil@d6f9955a5d5f/Mono.Cecil.dll
+ com.unity.testtools.codecoverage@e4e5058206c0/lib/ReportGenerator/ReportGeneratorMerged.dll
  com.unity.visualscripting@6279e2b7c485/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll
 Library/ScriptAssemblies/
  PPv2URPConverters.dll
@@ -396,8 +413,11 @@ Library/ScriptAssemblies/
  Unity.Bindings.OpenImageIO.Editor.dll
  Unity.Burst.dll
  Unity.Burst.Editor.dll
+ Unity.Cinemachine.dll
+ Unity.Cinemachine.Editor.dll
  Unity.Collections.dll
  Unity.Collections.Editor.dll
+ Unity.EditorCoroutines.Editor.dll
  Unity.InputSystem.dll
  Unity.InputSystem.ForUI.dll
  Unity.InternalAPIEditorBridge.001.dll
@@ -406,6 +426,7 @@ Library/ScriptAssemblies/
  Unity.Mathematics.Editor.dll
  Unity.Multiplayer.Center.Common.dll
  Unity.Multiplayer.Center.Editor.dll
+ Unity.Performance.Profile-Analyzer.Editor.dll
  Unity.PlasticSCM.Editor.dll
  Unity.Recorder.Base.dll
  Unity.Recorder.dll
@@ -427,9 +448,15 @@ Library/ScriptAssemblies/
  Unity.RenderPipelines.Universal.Shaders.dll
  Unity.Rider.Editor.dll
  Unity.Searcher.Editor.dll
+ Unity.Settings.Editor.dll
  Unity.ShaderGraph.Editor.dll
+ Unity.Splines.dll
+ Unity.Splines.Editor.dll
  Unity.Sysroot.Linux_x86_64.dll
  Unity.SysrootPackage.Editor.dll
+ Unity.TestTools.CodeCoverage.Editor.dll
+ Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.dll
+ Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.dll
  Unity.TextMeshPro.dll
  Unity.TextMeshPro.Editor.dll
  Unity.Timeline.dll
@@ -450,7 +477,7 @@ Library/ScriptAssemblies/
  UnityEngine.UI.dll
 
 [analyzerReferences]
-../../../
+../../../../
  ../../Users/miguelolivares/.vscode/extensions/visualstudiotoolsforunity.vstuc-1.2.2/Analyzers/Microsoft.Unity.Analyzers.dll
  applicaciones/Unity/Hub/Editor/6000.1.5f1/Unity.app/Contents/Tools/Unity.SourceGenerators/
   Unity.Properties.SourceGenerator.dll
